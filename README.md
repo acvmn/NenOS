@@ -11,11 +11,11 @@ NenOS is an operating system written in assembly language. It runs in real mode 
 - DIR - show directory.
 - HELP - displaying available commands.
 - MEM - displaying available memory.
-- READ &lt;number&gt; - read the document.
+- READ &lt;name&gt; - read the document.
 - REBOOT - reboot the computer.
-- RUN &lt;number&gt; - run binary.
+- RUN &lt;name&gt; - run binary.
 - TIME - launches the watch app.
-- WRITE &lt;number&gt; - write the document.
+- WRITE &lt;name&gt; - write the document.
 
 ## Assembler
 The built‑in NenOS assembler currently supports the:
