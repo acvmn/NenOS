@@ -2,20 +2,20 @@
 NenOS is an operating system written in assembly language. It runs in real mode (x16) using BIOS interrupts. It has a simple file system and a built‑in assembler.
 
 ## Commands
-- BUILD &lt;code.asm&gt; &lt;build.bin&gt; - compile file to binary.
-- CALC &lt;10 * 10&gt; - calculate sample.
+- BUILD code.asm build.bin - compile file to binary.
+- CALC 10 * 10 - calculate sample.
 - CLS - clear the screen.
-- COPY &lt;first.txt&gt; &lt;second.txt&gt; - copy the document.
-- CREATE &lt;new.txt&gt; - create the document.
-- DELETE &lt;old.txt&gt; - delete the document.
+- COPY first.txt second.txt - copy the document.
+- CREATE new.txt - create the document.
+- DELETE old.txt - delete the document.
 - DIR - show directory.
 - HELP - displaying available commands.
 - MEM - displaying available memory.
-- READ &lt;info.txt&gt; - read the document.
+- READ info.txt - read the document.
 - REBOOT - reboot the computer.
-- RUN &lt;build.bin&gt; - run binary.
+- RUN build.bin - run binary.
 - TIME - launches the watch app.
-- WRITE &lt;info.txt&gt; - write the document.
+- WRITE info.txt - write the document.
 
 ## Assembler
 The built‑in NenOS assembler currently supports the:
