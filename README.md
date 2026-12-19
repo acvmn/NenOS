@@ -88,4 +88,5 @@ text: db "Hello, World!", 0
 ```
 
 ## Screenshots
-![alt Preview](preview.png)
+<img src="preview.png" alt="Preview" height="500">
+
