@@ -1,6 +1,6 @@
 git add -A
 git commit -m "upd"
-git pull origin main --rebase
+git pull origin main --rebase --autostash
 git push origin main
 gh release delete Release --yes 2>nul
 git push --delete origin Release 2>nul
